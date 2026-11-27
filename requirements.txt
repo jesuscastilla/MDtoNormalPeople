@@ -1,0 +1,7 @@
+# Dependencia en tiempo de ejecución
+Markdown>=3.5
+
+# Generar el .exe (opcional):
+#   python -m pip install pyinstaller
+#   python herramientas\crear_icono.py
+#   python -m PyInstaller --noconfirm --clean --onefile --windowed --name "MD a PDF" --icon icono.ico md_a_pdf.py
